@@ -6,16 +6,13 @@ let applicantsData = [];
 //     await loadApplicants();
 // });
 
+// 2026-12-13: 로그인은 서버(nginx)가 검사하므로 화면 속 비밀번호 칸은 건너뛴다.
+// 원래 파일: /home/ubuntu/seed-sharing-2026-backup/admin.js.bak-20261213
 function checkPassword() {
-    const pwd = document.getElementById('adminPassword').value;
-    if (pwd === 'seedapp4020') {
-        document.getElementById('loginOverlay').style.display = 'none';
-        document.getElementById('adminContent').style.display = 'block';
-        loadInventory();
-        loadApplicants();
-    } else {
-        alert('비밀번호가 올바르지 않습니다.');
-    }
+    document.getElementById('loginOverlay').style.display = 'none';
+    document.getElementById('adminContent').style.display = 'block';
+    loadInventory();
+    loadApplicants();
 }
 
 function switchTab(tabId) {
@@ -270,4 +267,11 @@ async function resetApplicants() {
         console.error('Error resetting applicants:', err);
         alert('서버 오류가 발생했습니다.');
     }
+}
+
+// 2026-12-13: 화면을 열면 바로 관리자 내용을 보여 준다
+if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', checkPassword);
+} else {
+    checkPassword();
 }

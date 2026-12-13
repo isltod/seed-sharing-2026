@@ -1,164 +1,146 @@
 [
   {
     "id": 1,
-    "family": "배추과",
-    "name": "갓",
-    "quantity": 7
-  },
-  {
-    "id": 2,
-    "family": "가지과",
-    "name": "까망가지",
-    "quantity": 5
-  },
-  {
-    "id": 3,
-    "family": "가지과",
-    "name": "자색토마토",
-    "quantity": 4
-  },
-  {
-    "id": 4,
-    "family": "가지과",
-    "name": "흑토끼토마토",
-    "quantity": 8
-  },
-  {
-    "id": 5,
-    "family": "박과",
-    "name": "긴단호박",
-    "quantity": 13
-  },
-  {
-    "id": 6,
-    "family": "박과",
-    "name": "고지박",
-    "quantity": 2
-  },
-  {
-    "id": 7,
-    "family": "박과",
-    "name": "도깨비박",
-    "quantity": 7
-  },
-  {
-    "id": 8,
-    "family": "박과",
-    "name": "수세미",
+    "family": "순천씨앗도서관",
+    "name": "영선배추",
     "quantity": 17
   },
   {
-    "id": 9,
-    "family": "콩과",
-    "name": "나물콩",
-    "quantity": 19
+    "id": 2,
+    "family": "강화씨앗도서관",
+    "name": "의성배추",
+    "quantity": 1
   },
   {
-    "id": 10,
-    "family": "콩과",
-    "name": "반달콩",
+    "id": 3,
+    "family": "부여씨앗도서관",
+    "name": "옛날배추",
+    "quantity": 18
+  },
+  {
+    "id": 4,
+    "family": "세종씨앗도서관",
+    "name": "구억배추",
+    "quantity": 17
+  },
+  {
+    "id": 5,
+    "family": "중앙채종포",
+    "name": "경종배추",
+    "quantity": 35
+  },
+  {
+    "id": 6,
+    "family": "세종씨앗도서관",
+    "name": "적갓",
+    "quantity": 14
+  },
+  {
+    "id": 7,
+    "family": "관악씨앗도서관",
+    "name": "야생청갓",
+    "quantity": 8
+  },
+  {
+    "id": 8,
+    "family": "포항씨앗도서관",
+    "name": "유채",
     "quantity": 12
   },
   {
+    "id": 9,
+    "family": "강화씨앗도서관",
+    "name": "쥐꼬리무",
+    "quantity": 16
+  },
+  {
+    "id": 10,
+    "family": "강화씨앗도서관",
+    "name": "벗들무시",
+    "quantity": 14
+  },
+  {
     "id": 11,
-    "family": "콩과",
-    "name": "베틀콩",
-    "quantity": 22
+    "family": "중앙채종포",
+    "name": "단지무",
+    "quantity": 13
   },
   {
     "id": 12,
-    "family": "콩과",
-    "name": "서리태",
-    "quantity": 26
+    "family": "순천씨앗도서관",
+    "name": "별량상추",
+    "quantity": 18
   },
   {
     "id": 13,
-    "family": "콩과",
-    "name": "약콩",
-    "quantity": 25
+    "family": "세종씨앗도서관",
+    "name": "담배상추",
+    "quantity": 19
   },
   {
     "id": 14,
-    "family": "콩과",
-    "name": "노란팥",
-    "quantity": 4
+    "family": "중앙채종포",
+    "name": "노랑상추",
+    "quantity": 0
   },
   {
     "id": 15,
-    "family": "콩과",
-    "name": "비단팥",
-    "quantity": 32
+    "family": "중앙채종포",
+    "name": "개세빠닥상추",
+    "quantity": 25
   },
   {
     "id": 16,
-    "family": "콩과",
-    "name": "이팥",
-    "quantity": 65
+    "family": "강화씨앗도서관",
+    "name": "흰당근",
+    "quantity": 20
   },
   {
     "id": 17,
-    "family": "콩과",
-    "name": "팥",
-    "quantity": 10
+    "family": "세종씨앗도서관",
+    "name": "고수",
+    "quantity": 7
   },
   {
     "id": 18,
-    "family": "콩과",
-    "name": "회색팥",
-    "quantity": 11
+    "family": "포항씨앗도서관",
+    "name": "근대",
+    "quantity": 19
   },
   {
     "id": 19,
-    "family": "화본과",
-    "name": "찰수수",
-    "quantity": 44
+    "family": "세종씨앗도서관",
+    "name": "뿔시금치",
+    "quantity": 10
   },
   {
     "id": 20,
-    "family": "화본과",
-    "name": "단수수",
-    "quantity": 9
+    "family": "세종씨앗도서관",
+    "name": "조선대파",
+    "quantity": 19
   },
   {
     "id": 21,
-    "family": "화본과",
-    "name": "찰옥수수",
-    "quantity": 4
+    "family": "포항씨앗도서관",
+    "name": "아욱",
+    "quantity": 21
   },
   {
     "id": 22,
-    "family": "수선화과",
-    "name": "조선파(약파)",
-    "quantity": 91
+    "family": "논산씨앗도서관",
+    "name": "앉은뱅이밀",
+    "quantity": 14
   },
   {
     "id": 23,
-    "family": "수선화과",
-    "name": "두메부추",
-    "quantity": 34
+    "family": "세종씨앗도서관",
+    "name": "흑찰보리",
+    "quantity": 16
   },
   {
     "id": 24,
-    "family": "미나리과",
-    "name": "구릿대",
-    "quantity": 2
-  },
-  {
-    "id": 25,
-    "family": "아욱과",
-    "name": "목화",
-    "quantity": 80
-  },
-  {
-    "id": 26,
-    "family": "사초과",
-    "name": "왕골",
-    "quantity": 31
-  },
-  {
-    "id": 27,
-    "family": "국화과",
-    "name": "홍화",
-    "quantity": 6
+    "family": "논산씨앗도서관",
+    "name": "흑보리",
+    "quantity": 20
   }
 ]
